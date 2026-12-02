@@ -1,7 +1,7 @@
 /* Pricing page (pricing.html), Nov 2026. One price: A$5.50 per client a month for everything, minimum A$250 a month
    (the same as the homepage calculator). Microsoft's costs are estimates, billed by Microsoft: Power Apps Premium about
    A$29.90 a person a month, AI credits from about A$50 a month, and the Client Portal (Power Pages) about A$5.50 for
-   each client who signs in that month. Setup A$7,249 once, by Bunya. Draft prices, A$ before GST. */
+   each client who signs in that month. Setup A$7,249 once, by Bunya. Prices in A$, before GST. */
 (function(){
   var d = document, $ = function(id){ return d.getElementById(id); };
   if (!$('pzN')) return;
