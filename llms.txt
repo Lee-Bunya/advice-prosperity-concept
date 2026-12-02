@@ -1,0 +1,45 @@
+# Advice Prosperity
+
+> Advice Prosperity (AP) is practice software for Australian financial advice firms, built by advisers for advisers. It prepares the work between every client meeting (file notes, fact finds, strategy papers, SOA request packs and review packs) and a person in the practice reviews and approves every step. It runs inside the firm's own Microsoft 365, so client data stays with the firm.
+
+## What it does
+
+- One record for every client and one workflow for every piece of advice. Onboarding, Statements of Advice (SOAs), reviews and fee consent move through one pipeline the whole team can see.
+- File notes are prepared from each meeting, ready to check and file.
+- Fact finds are filled from what was said in the meeting and the documents on file, with the source shown next to each answer.
+- Strategy papers and SOA request packs are prepared for paraplanning, with nothing re-keyed.
+- Review packs and fee consent are prepared before the annual review.
+- A client portal lets clients see, sign and send their documents.
+- Nothing reaches a client or a paraplanner until someone in the practice approves it, and the record shows who approved what, and when.
+
+## The problem it solves
+
+An outsourced Statement of Advice typically takes about 21 business days from the first meeting to advice on the table, and most of that time is typing, re-keying and waiting rather than advice. Advice Prosperity prepares the work between every step, taking that from 21 business days to 30 minutes, and the practice's people still review and approve it. (The 21 days is an illustration of a typical outsourced SOA; each practice's timing differs.)
+
+## Your data
+
+Advice Prosperity is installed in the practice's own Microsoft 365 tenant, under the practice's security and logins. Records are kept in Dataverse, documents are filed to SharePoint and reports are built in Power BI. Advice Prosperity does not hold client records on its own servers. It connects to planning software, Outlook and Teams, platform data feeds, research data, insurance quotes and client portals; connections are agreed and tested for each firm.
+
+## Proof
+
+Advice Prosperity was first put to work in a 20-person advice practice in regional Victoria. It is in practice at Falcon Financial Advisers: Falcon went live four months after signing on, the whole team (partners, advisers, paraplanner and client services) was working in it by day 3, and Falcon's own 75-step advice process is built in.
+
+## Pricing (draft, November 2026, AUD before GST)
+
+- A$5.50 per client, per month, for the whole of Advice Prosperity. Unlimited users. Minimum A$250 a month. No fee per Statement of Advice.
+- Microsoft 365 costs are billed by Microsoft, separately.
+- One-off setup by Bunya, the implementation partner, which maps the practice's process, installs the system and trains the team.
+
+## Pages
+
+- [Home](https://adviceprosperity.com.au/): overview, where the time goes, your data, proof and pricing summary
+- [Run your practice](https://adviceprosperity.com.au/command-centre.html): the advice pipeline, client records and practice reporting
+- [Prepare advice](https://adviceprosperity.com.au/advice-engine.html): file notes, fact finds, strategy papers, SOA request packs and review preparation
+- [Pricing](https://adviceprosperity.com.au/pricing.html): full pricing with Microsoft and setup costs
+- [Book a demo](https://adviceprosperity.com.au/demo.html): a 30-minute video call with someone who has worked in an advice practice
+
+## Contact
+
+- Phone: 1300 286 922
+- Email: enquiries@adviceprosperity.com.au
+- Serves advice practices across Australia
