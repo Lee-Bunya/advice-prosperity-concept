@@ -24,7 +24,7 @@ Advice Prosperity is installed in the practice's own Microsoft 365 tenant, under
 
 Advice Prosperity was first put to work in a 20-person advice practice in regional Victoria. It is in practice at Falcon Financial Advisers: Falcon went live four months after signing on, the whole team (partners, advisers, paraplanner and client services) was working in it by day 3, and Falcon's own 75-step advice process is built in.
 
-## Pricing (draft, November 2026, AUD before GST)
+## Pricing (AUD, before GST)
 
 - A$5.50 per client, per month, for the whole of Advice Prosperity. Unlimited users. Minimum A$250 a month. No fee per Statement of Advice.
 - Microsoft 365 costs are billed by Microsoft, separately.
