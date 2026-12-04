@@ -1,0 +1,54 @@
+/* FAQ page (faq.html). Builds on site.css tokens: --bluestone, --brick, --fleece, --lace, --rule, --wheat, --ink. */
+
+.fq-hero .btn.fq-ghost{color:var(--fleece);border-color:rgba(246,241,232,.5)}
+.fq-hero .btn.fq-ghost:hover{background:var(--fleece);border-color:var(--fleece);color:var(--bluestone)}
+
+.fq-sec{padding:clamp(56px,7vw,104px) 0 clamp(72px,9vw,128px);background:var(--lace)}
+.fq-sec .wrap{display:grid;grid-template-columns:minmax(200px,260px) 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+
+/* Topic list: sticks beside the questions on wide screens */
+.fq-nav{position:sticky;top:104px}
+.fq-nav-k{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);margin-bottom:14px}
+.fq-nav ul{list-style:none;border-top:1px solid var(--rule)}
+.fq-nav li{border-bottom:1px solid var(--rule)}
+.fq-nav li a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;font-size:14.5px;font-weight:500;color:var(--bluestone);text-decoration:none;transition:color .2s}
+.fq-nav li a:hover{color:var(--brick)}
+.fq-nav li small{font-size:12px;font-weight:400;color:var(--workshirt)}
+.fq-nav-call{display:block;margin-top:26px;font-size:13.5px;color:var(--ink);text-decoration:none;line-height:1.5}
+.fq-nav-call b{display:block;font-size:17px;font-weight:600;color:var(--bluestone)}
+.fq-nav-call:hover b{color:var(--brick)}
+
+/* Question groups */
+.fq-group{scroll-margin-top:100px}
+.fq-group+.fq-group{margin-top:clamp(48px,6vw,80px)}
+.fq-group h2{font-size:clamp(26px,2.8vw,38px);letter-spacing:-.03em;line-height:1.1;margin-bottom:clamp(16px,2vw,24px)}
+
+/* One question */
+.fq{border-top:1px solid var(--rule);scroll-margin-top:100px}
+.fq:last-child{border-bottom:1px solid var(--rule)}
+.fq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0;cursor:pointer}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary h3{font-size:clamp(17px,1.5vw,20px);font-weight:600;letter-spacing:-.015em;line-height:1.35;color:var(--bluestone);transition:color .2s}
+.fq summary:hover h3{color:var(--brick)}
+.fq summary i{flex:none;position:relative;width:30px;height:30px;border:1px solid var(--rule);border-radius:50%;transition:background .25s,border-color .25s}
+.fq summary i::before,.fq summary i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--bluestone);transform:translate(-50%,-50%);transition:transform .3s var(--ease),background .25s}
+.fq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.fq[open] summary i{background:var(--bluestone);border-color:var(--bluestone)}
+.fq[open] summary i::before,.fq[open] summary i::after{background:var(--fleece)}
+.fq[open] summary i::after{transform:translate(-50%,-50%) rotate(0deg)}
+.fq-a{padding:0 clamp(0px,4vw,54px) 24px 0;max-width:44em}
+.fq-a p{font-size:16px;line-height:1.7;color:var(--ink)}
+.fq-a p+p{margin-top:12px}
+.fq-a a{color:var(--brick);font-weight:500}
+.fq[open] .fq-a{animation:fqIn .35s var(--ease)}
+@keyframes fqIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fq[open] .fq-a{animation:none}.fq summary i::before,.fq summary i::after{transition:none}}
+
+@media (max-width:860px){
+  .fq-sec .wrap{grid-template-columns:1fr}
+  .fq-nav{position:static}
+  .fq-nav ul{display:flex;flex-wrap:wrap;gap:8px;border-top:none}
+  .fq-nav li{border:none}
+  .fq-nav li a{padding:8px 14px;border:1px solid var(--rule);border-radius:999px;font-size:13.5px;background:var(--fleece)}
+  .fq-nav-call{display:none}
+}
