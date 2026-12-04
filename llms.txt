@@ -22,7 +22,7 @@ Advice Prosperity is installed in the practice's own Microsoft 365 tenant, under
 
 ## Proof
 
-Advice Prosperity was first put to work in a 20-person advice practice in regional Victoria. It is in practice at Falcon Financial Advisers: Falcon went live four months after signing on, the whole team (partners, advisers, paraplanner and client services) was working in it by day 3, and Falcon's own 75-step advice process is built in.
+Advice Prosperity was first put to work in a 20-person advice practice in regional Victoria. It is in practice at Falcon Financial Advisers: the whole team (partners, advisers, paraplanner and client services) was working in it by day 3 after going live, and Falcon's own 75-step advice process is built in. Practices typically go live 6–12 weeks after signing on.
 
 ## Pricing (AUD, before GST)
 
