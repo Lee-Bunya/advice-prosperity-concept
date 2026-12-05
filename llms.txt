@@ -37,6 +37,10 @@ Advice Prosperity was first put to work in a 20-person advice practice in region
 - [Prepare advice](https://adviceprosperity.com.au/advice-engine.html): file notes, fact finds, strategy papers, SOA request packs and review preparation
 - [Pricing](https://adviceprosperity.com.au/pricing.html): full pricing with Microsoft and setup costs
 - [FAQ](https://adviceprosperity.com.au/faq.html): answers to common adviser questions about how it works, data and security, Microsoft 365, integrations, pricing and setup
+- [Insights](https://adviceprosperity.com.au/insights/): practical guides for advice practices
+  - [How long should a Statement of Advice take?](https://adviceprosperity.com.au/insights/how-long-should-an-soa-take.html)
+  - [Ongoing fee renewal and consent: a practical guide](https://adviceprosperity.com.au/insights/ongoing-fee-renewal-and-consent.html)
+  - [Running an advice practice on Microsoft 365](https://adviceprosperity.com.au/insights/microsoft-365-for-advice-practices.html)
 - [Book a demo](https://adviceprosperity.com.au/demo.html): a 30-minute video call with someone who has worked in an advice practice
 
 ## Contact
