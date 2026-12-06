@@ -28,7 +28,7 @@ Advice Prosperity was first put to work in a 20-person advice practice in region
 
 - A$5.50 per client, per month, for the whole of Advice Prosperity. Unlimited users. Minimum A$250 a month. No fee per Statement of Advice.
 - Microsoft 365 costs are billed by Microsoft, separately.
-- One-off setup by Bunya, the implementation partner, which maps the practice's process, installs the system and trains the team.
+- One-off setup by Bunya, the IT implementation partner, which maps the practice's process, installs the system and trains the team. Tech support is included; Bunya also offers monthly support upgrades and optional add-ons.
 
 ## Pages
 
@@ -36,6 +36,7 @@ Advice Prosperity was first put to work in a 20-person advice practice in region
 - [Run your practice](https://adviceprosperity.com.au/command-centre.html): the advice pipeline, client records and practice reporting
 - [Prepare advice](https://adviceprosperity.com.au/advice-engine.html): file notes, fact finds, strategy papers, SOA request packs and review preparation
 - [Pricing](https://adviceprosperity.com.au/pricing.html): full pricing with Microsoft and setup costs
+- [Implementation partners](https://adviceprosperity.com.au/partners.html): Bunya, the IT implementation partner that sets up Advice Prosperity in a practice's Microsoft 365, trains the team and provides tech support, with optional monthly support upgrades and add-ons
 - [FAQ](https://adviceprosperity.com.au/faq.html): answers to common adviser questions about how it works, data and security, Microsoft 365, integrations, pricing and setup
 - [Insights](https://adviceprosperity.com.au/insights/): practical guides for advice practices
   - [How long should a Statement of Advice take?](https://adviceprosperity.com.au/insights/how-long-should-an-soa-take.html)
