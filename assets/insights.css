@@ -62,3 +62,52 @@
   .in-sec .wrap{grid-template-columns:1fr}
   .in-side{position:static}
 }
+
+/* Design pass (Dana, Dec 2026): featured guide in the header, framed guide cards */
+.in-index>.arcset{z-index:1}
+.phero.dark.in-index>.arcset{width:clamp(110px,12vw,190px)}
+@media (min-width:901px){
+  .in-index .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,480px);gap:clamp(32px,4vw,64px);align-items:center;padding-right:calc(var(--wide-edge) + clamp(50px,10.5vw,180px))}
+  .phero.dark.in-index .phero-tx{width:auto}
+}
+.in-feat-k{display:flex;align-items:center;gap:10px;font-size:var(--label);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--workshirt)}
+.in-feat-k::before{content:"";width:18px;height:2px;background:var(--brick)}
+.in-ft{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:auto;padding-top:18px;border-top:1px solid var(--rule)}
+.in-ft .in-tile-meta{margin:0}
+.in-ft em{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600;font-style:normal;color:var(--bluestone);white-space:nowrap;transition:color .2s}
+.in-ft em::after{content:"\2192";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--frame-line);font-size:13px;transition:background .25s,border-color .25s,color .25s,transform .3s var(--ease)}
+a:hover .in-ft em{color:var(--brick)}
+a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color:#fff;transform:translateX(3px)}
+
+/* Featured guide card (header) */
+.in-feat{position:relative;z-index:2;display:flex;flex-direction:column;gap:12px;justify-self:end;width:100%;max-width:520px;margin:clamp(40px,5vw,72px) 0;padding:clamp(26px,2.6vw,38px);background:var(--lace);border-radius:0 var(--card-arch) 0 0;box-shadow:0 50px 90px -40px rgba(5,10,16,.65);outline:1px solid var(--frame-line-dark);outline-offset:var(--frame-gap);text-decoration:none;color:var(--ink)}
+.in-feat .in-feat-k{margin-bottom:6px}
+.in-feat h2{font-size:clamp(24px,2.1vw,32px);letter-spacing:-.025em;line-height:1.12;color:var(--bluestone);transition:color .2s}
+.in-feat p{font-size:15px;line-height:1.6}
+.in-feat:hover h2{color:var(--brick)}
+
+/* Guide list */
+.in-sec.in-list{background:var(--fleece)}
+.in-list .wrap{row-gap:clamp(22px,2.4vw,32px)}
+.in-head{grid-column:1/-1}
+.in-sec .in-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:clamp(20px,2.4vw,32px)}
+.in-tile{position:relative;gap:14px;padding:clamp(28px,3vw,44px);background:#fff;border:0;border-radius:0 calc(var(--card-arch) * 1.4) 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 40px 80px -56px rgba(17,28,38,.5);transition:box-shadow .3s,transform .3s var(--ease)}
+.in-tile::after{content:"";position:absolute;inset:10px;border:1px solid var(--frame-line);border-radius:0 calc(var(--card-arch) * 1.4 - 10px) 0 0;opacity:.55;pointer-events:none;transition:opacity .3s}
+.in-tile:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(27,42,56,.08),0 50px 90px -50px rgba(17,28,38,.6)}
+.in-tile:hover::after{opacity:1}
+.in-tile h2{font-size:clamp(22px,1.9vw,28px);line-height:1.15;color:var(--bluestone);transition:color .2s}
+.in-tile:hover h2{color:var(--brick)}
+
+@media (max-width:900px){
+  .in-feat{width:auto;max-width:none;margin:var(--frame-gap) var(--frame-gap) 40px}
+  .in-tile{padding:30px 22px 24px}
+  .in-tile::after{inset:7px;border-radius:0 calc(var(--card-arch) * 1.4 - 7px) 0 0}
+}
+@media (max-width:480px){.in-ft em{font-size:0;gap:0}}
+.in-feat h2 span{display:block}
+@media (min-width:901px){.in-feat h2 span{white-space:nowrap}.in-feat h2{font-size:clamp(22px,1.95vw,28px)}}
+
+/* Closing band: image enlarged from its top edge so the notebook sits lower, arc in the bottom-right corner */
+.in-close .close-ph .ph img{scale:1.18;transform-origin:72% 0}
+.in-close .close-ph .close-arc{top:auto;bottom:0;right:0}
+@media (max-width:900px){.in-close .close-ph .close-arc{top:auto;bottom:0}}
