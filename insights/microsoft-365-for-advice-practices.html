@@ -82,8 +82,8 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="../assets/site.css?v=202612091033">
-<link rel="stylesheet" href="../assets/insights.css?v=202612091033">
+<link rel="stylesheet" href="../assets/site.css?v=202612091053">
+<link rel="stylesheet" href="../assets/insights.css?v=202612091053">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -111,7 +111,7 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" class="in-art">
 <section class="phero dark in-hero">
   <div class="wrap"><div class="phero-tx">
     <nav class="in-crumb rv" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="./">Insights</a></nav>
@@ -119,38 +119,42 @@
     <h1 class="rv">Running an advice practice on Microsoft 365:<span>where your client data lives.</span></h1>
     <p class="lede rv">Most practices already pay for Microsoft 365 and use it for email and documents. It can also hold your client records, keep them in Australia and stay under your own security.</p>
     <p class="in-meta rv"><time datetime="2026-12-06">6 December 2026</time> &middot; 5 min read &middot; Advice Prosperity</p>
-  </div></div>
+  </div>
+  <aside class="in-short rv" aria-label="Short answer">
+    <span class="in-feat-k">Short answer</span>
+    <p>With practice software built on Microsoft 365, client records live in Dataverse, documents in SharePoint and reports in Power BI, all inside your firm's own Microsoft tenant.<br>Your existing sign-in, multi-factor authentication and access rules apply, and the vendor doesn't need to hold a copy of your client data on its own servers.</p>
+  </aside>
+  </div>
   <div class="arcset br" aria-hidden="true"><div class="arc ring o-br g-brass-maple"></div><div class="arc ring o-br"></div><div class="arc o-br g-overcast-workshirt"></div></div>
 </section>
 
 <section class="in-sec">
   <div class="wrap">
     <article class="in-body">
-<p class="ans"><strong>Short answer:</strong> with practice software built on Microsoft 365, client records live in Dataverse, documents in SharePoint and reports in Power BI, all inside your firm's own Microsoft tenant. Your existing sign-in, multi-factor authentication and access rules apply, and the vendor doesn't need to hold a copy of your client data on its own servers.</p>
 
-<h2>Why it matters where client data lives</h2>
+<h2 id="why-it-matters-where-client-data-lives">Why it matters where client data lives</h2>
 <p>An advice practice holds some of the most sensitive data there is: identity documents, tax file details, balances, health information for insurance. With a typical software-as-a-service platform, that data sits in the vendor's systems under the vendor's security. If the vendor is breached, changes hands or shuts down, your client data goes with it.</p>
 <p>Keeping records in your own Microsoft 365 changes who holds them. The data stays in your tenant, under the security you already manage.</p>
 
-<h2>What each Microsoft piece does</h2>
-<ul>
+<h2 id="what-each-microsoft-piece-does">What each Microsoft piece does</h2>
+<ul class="in-pieces">
 <li><strong>Dataverse</strong> holds the structured records: households, people, assets, advice in progress, reviews, consents. Access can be set by role, team, record and field.</li>
 <li><strong>SharePoint</strong> holds the documents, filed against the client: statements, ID, file notes, SOAs, signed consents.</li>
 <li><strong>Power BI</strong> builds practice reporting from those records: pipeline, reviews due, revenue, workload.</li>
 <li><strong>Outlook and Teams</strong> stay where your team already works, with client emails and meetings linked to the record.</li>
 </ul>
 
-<h2>Security you already have</h2>
+<h2 id="security-you-already-have">Security you already have</h2>
 <p>Because the system runs in your tenant, the controls you already rely on apply to it too: Microsoft sign-in, multi-factor authentication and conditional access. Changes to records can be audited in Dataverse, so you can see who changed what and when.</p>
 
-<h2>Keeping data in Australia</h2>
+<h2 id="keeping-data-in-australia">Keeping data in Australia</h2>
 <p>Microsoft operates Australian data centres, and a practice system can be set up so its records, documents and backups stay in Australia, with separate build, test and live environments. Ask any vendor to state where your data is hosted and backed up, in writing.</p>
 
-<h2>What it costs on the Microsoft side</h2>
+<h2 id="what-it-costs-on-the-microsoft-side">What it costs on the Microsoft side</h2>
 <p>You'll need Microsoft 365 business licences, which most practices have already, plus a Power Apps Premium licence for each person who uses the practice system. Clients signing in to a portal are licensed separately. As a guide, five users and 50 clients signing in each month cost about A$475 a month, billed by Microsoft. Copilot is optional.</p>
 
-<h2>Five questions to ask any practice-software vendor</h2>
-<ol>
+<h2 id="five-questions-to-ask-any-practice-software-vendor" class="in-h-one">Five questions to ask any practice-software vendor</h2>
+<ol class="in-qs">
 <li>Where exactly is our client data stored, and is a copy held anywhere outside our control?</li>
 <li>Is it hosted and backed up in Australia?</li>
 <li>Do our own sign-in, multi-factor authentication and access rules apply?</li>
@@ -158,23 +162,30 @@
 <li>If we leave, what do we take with us, and how?</li>
 </ol>
 
-<h2>How Advice Prosperity does it</h2>
+<h2 id="how-advice-prosperity-does-it">How Advice Prosperity does it</h2>
 <p>Advice Prosperity is installed in your own Microsoft 365. Records are kept in Dataverse, documents in SharePoint and reports in Power BI, under your security and your logins, and we don't hold your client records on our servers. It's set up in Australian data centres, and it uses enterprise AI services that don't train on your prompts or client data. See <a href="../index.html#data">how your data stays with you</a>, or <a href="../pricing.html">the full pricing with Microsoft costs</a>.</p>
 
     </article>
     <aside class="in-side">
-      <div class="in-card"><div class="in-k">From the FAQ</div><ul><li><a href="../faq.html#where-is-our-client-data-stored">Where is our client data stored?</a></li><li><a href="../faq.html#do-we-need-microsoft-365">Do we need Microsoft 365?</a></li></ul><a class="in-more" href="../faq.html">All questions &rarr;</a></div>
-      <div class="in-card"><div class="in-k">More insights</div><ul><li><a href="how-long-should-an-soa-take.html">How long should a Statement of Advice take?</a></li><li><a href="ongoing-fee-renewal-and-consent.html">Ongoing fee renewal and consent: a practical guide for advice practices</a></li></ul></div>
-      <div class="in-card in-demo"><b>See it with your own process.</b><span>Thirty minutes, on a video call, with someone who has worked in an advice practice.</span><a class="btn sm" href="../demo.html">Book a demo</a></div>
+      <div class="in-side-in">
+        <nav class="in-card in-toc" aria-label="In this guide"><div class="in-k">In this guide</div><ol><li><a href="#why-it-matters-where-client-data-lives">Why it matters where client data lives</a></li><li><a href="#what-each-microsoft-piece-does">What each Microsoft piece does</a></li><li><a href="#security-you-already-have">Security you already have</a></li><li><a href="#keeping-data-in-australia">Keeping data in Australia</a></li><li><a href="#what-it-costs-on-the-microsoft-side">What it costs on the Microsoft side</a></li><li><a href="#five-questions-to-ask-any-practice-software-vendor">Five questions to ask any practice-software vendor</a></li><li><a href="#how-advice-prosperity-does-it">How Advice Prosperity does it</a></li></ol></nav>
+        <div class="in-card in-demo"><b>See it with your own process.</b><span>Thirty minutes, on a video call, with someone who has worked in an advice practice.</span><a class="btn sm" href="../demo.html">Book a demo</a><a class="in-tel" href="tel:1300286922">Or call 1300 286 922</a></div>
+      </div>
     </aside>
+    <div class="in-more-wrap">
+      <span class="in-feat-k rv">Keep reading</span>
+      <div class="in-more-grid">
+        <div class="in-card in-faq rv"><div class="in-k">From the FAQ</div><ul><li><a href="../faq.html#where-is-our-client-data-stored">Where is our client data stored?</a></li><li><a href="../faq.html#do-we-need-microsoft-365">Do we need Microsoft 365?</a></li></ul><a class="in-more" href="../faq.html">All questions &rarr;</a></div>
+        <a class="in-tile rv" href="how-long-should-an-soa-take.html"><span class="in-tag">Advice production</span><h2>How long should a Statement of Advice take?</h2><span class="in-ft"><span class="in-tile-meta">5 min read</span><em>Read the guide</em></span></a>
+        <a class="in-tile rv" href="ongoing-fee-renewal-and-consent.html"><span class="in-tag">Compliance</span><h2>Ongoing fee renewal and consent: a practical guide for advice practices</h2><span class="in-ft"><span class="in-tile-meta">6 min read</span><em>Read the guide</em></span></a>
+      </div>
+    </div>
   </div>
 </section>
-<section class="in-cta">
-  <div class="wrap">
-    <p class="tagline light rv">Built by advisers, for advisers.</p>
-    <h2 class="rv">Less admin. <span>More time to grow.</span></h2>
-    <p class="rv">Book 30 minutes and we&rsquo;ll walk a client through the system the way your practice would.</p>
-    <div class="cta rv"><a class="btn on-dark" href="../demo.html">Book a demo</a><a class="tel" href="tel:1300286922">Call 1300 286 922</a></div>
+<section class="in-run" aria-label="Less admin. More time to grow.">
+  <div class="ticks" aria-hidden="true">
+    <div class="tick t2 in-run-small"><div class="track"><span>A$5.50 per client, per month</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Unlimited users</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>21 business days. Now 30 minutes.</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>A$5.50 per client, per month</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Unlimited users</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>21 business days. Now 30 minutes.</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>A$5.50 per client, per month</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Unlimited users</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>21 business days. Now 30 minutes.</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>A$5.50 per client, per month</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Unlimited users</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>21 business days. Now 30 minutes.</span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i></div></div>
+    <div class="tick t1 in-run-big"><div class="track"><span>Less admin. <em>More time to grow.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>We do the admin. <em>You do the advice.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Give your clients back <em>their adviser.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Less paperwork. <em>More people.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Time to nurture. <em>Room to grow.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Less admin. <em>More time to grow.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>We do the admin. <em>You do the advice.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Give your clients back <em>their adviser.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Less paperwork. <em>More people.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i><span>Time to nurture. <em>Room to grow.</em></span><i class="ag"><i class="arcset bl"><i class="arc ring o-bl"></i><i class="arc ring o-bl"></i><i class="arc o-bl"></i></i></i></div></div>
   </div>
 </section>
 </main>
@@ -202,6 +213,15 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=202612091033"></script>
+<script src="../assets/site.js?v=202612091053"></script>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.in-toc a'));
+  if(!links.length||!('IntersectionObserver' in window))return;
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[e.target.id];if(a)a.classList.add('on')}})},{rootMargin:'-20% 0px -70% 0px'});
+  Object.keys(map).forEach(function(id){var h=document.getElementById(id);if(h)io.observe(h)});
+})();
+</script>
 </body>
 </html>

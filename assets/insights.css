@@ -111,3 +111,117 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
 .in-close .close-ph .ph img{scale:1.18;transform-origin:72% 0}
 .in-close .close-ph .close-arc{top:auto;bottom:0;right:0}
 @media (max-width:900px){.in-close .close-ph .close-arc{top:auto;bottom:0}}
+
+/* ===== Article design pass (Dana, Dec 2026), scoped to .in-art ===== */
+/* Hero: headline left, Short answer card right */
+.in-art .in-hero>.arcset{z-index:1;width:clamp(110px,12vw,190px)}
+@media (min-width:901px){
+  .in-art .in-hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,460px);gap:clamp(32px,4vw,64px);align-items:center;padding-right:calc(var(--wide-edge) + clamp(50px,10.5vw,180px))}
+  .in-art .phero.dark.in-hero .phero-tx{width:auto}
+  .in-art .in-hero h1{font-size:clamp(32px,3.4vw,52px)}
+}
+.in-short{position:relative;z-index:2;justify-self:end;width:100%;max-width:500px;margin:clamp(40px,5vw,72px) 0;padding:clamp(26px,2.6vw,36px);background:var(--lace);border-radius:0 var(--card-arch) 0 0;box-shadow:0 50px 90px -40px rgba(5,10,16,.65);outline:1px solid var(--frame-line-dark);outline-offset:var(--frame-gap);color:var(--ink)}
+.in-short .in-feat-k{margin-bottom:14px}
+.in-short p{font-size:clamp(15px,1.15vw,16.5px);line-height:1.65;color:var(--bluestone)}
+
+/* Body */
+.in-art .in-sec{background:var(--fleece)}
+.in-art .in-sec .wrap{row-gap:clamp(56px,6vw,96px)}
+.in-art .in-body{counter-reset:sec}
+.in-art .in-body h2{counter-increment:sec;display:flex;flex-direction:column;gap:12px;scroll-margin-top:110px}
+.in-art .in-body h2::before{content:counter(sec,decimal-leading-zero);display:flex;align-items:center;gap:10px;font-size:var(--label);font-weight:600;letter-spacing:.16em;color:var(--brick)}
+.in-art .in-body h2:first-child{margin-top:0}
+
+/* The four Microsoft pieces as framed tiles */
+.in-art .in-pieces{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.in-art .in-pieces li{margin:0;position:relative;padding:22px 22px 20px;background:#fff;border-radius:0 26px 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5);font-size:15px;line-height:1.6}
+.in-art .in-pieces li::after{content:"";position:absolute;inset:7px;border:1px solid var(--frame-line);border-radius:0 19px 0 0;opacity:.5;pointer-events:none}
+.in-art .in-pieces li strong{display:block;margin-bottom:6px;font-size:18px;letter-spacing:-.015em;color:var(--bluestone)}
+
+/* Five questions as a numbered checklist card */
+.in-art .in-qs{list-style:none;padding:clamp(8px,1vw,12px) clamp(22px,2.4vw,32px);margin-top:22px;counter-reset:q;background:var(--lace);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px}
+.in-art .in-qs li{counter-increment:q;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:baseline;margin:0;padding:16px 0;border-top:1px solid var(--rule);color:var(--bluestone);font-weight:500}
+.in-art .in-qs li:first-child{border-top:0}
+.in-art .in-qs li::before{content:counter(q,decimal-leading-zero);font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--brick)}
+
+/* Sidebar: sticky contents + demo */
+.in-art .in-side{position:static;align-self:stretch;display:block}
+.in-art .in-side-in{position:sticky;top:104px;display:grid;gap:18px}
+.in-art .in-card{background:#fff;border:0;border-radius:0 26px 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5)}
+.in-art .in-toc ol{list-style:none;padding:0;counter-reset:t}
+.in-art .in-toc li{counter-increment:t;margin:0}
+.in-art .in-toc li+li{margin-top:2px}
+.in-art .in-toc a{display:grid;grid-template-columns:28px minmax(0,1fr);padding:7px 0;font-size:14px;font-weight:500;line-height:1.4;color:var(--workshirt);text-decoration:none;transition:color .2s}
+.in-art .in-toc a::before{content:counter(t,decimal-leading-zero);font-size:11.5px;font-weight:600;letter-spacing:.06em;color:var(--rule);padding-top:2px;transition:color .2s}
+.in-art .in-toc a:hover,.in-art .in-toc a.on{color:var(--bluestone)}
+.in-art .in-toc a.on::before,.in-art .in-toc a:hover::before{color:var(--brick)}
+.in-art .in-demo{background:var(--bluestone);border-radius:0 26px 0 0}
+
+/* Keep reading */
+.in-more-wrap{grid-column:1/-1;display:grid;gap:22px;padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--rule)}
+.in-more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,28px)}
+.in-art .in-faq{padding:clamp(24px,2.4vw,32px);background:var(--lace)}
+.in-art .in-faq li a{font-size:16px}
+.in-more-grid .in-tile{padding:clamp(24px,2.4vw,32px)}
+.in-more-grid .in-tile h2{font-size:clamp(19px,1.5vw,22px)}
+
+/* Closing band */
+.in-art .in-cta{position:relative;overflow:hidden}
+.in-art .in-cta .wrap{position:relative;z-index:2}
+.in-art .in-cta>.arcset{width:clamp(120px,13vw,200px)}
+
+@media (max-width:900px){
+  .in-short{width:auto;max-width:none;margin:var(--frame-gap) var(--frame-gap) 40px}
+  .in-art .in-side-in{position:static}
+  .in-more-grid{grid-template-columns:1fr}
+  .in-art .in-cta>.arcset{width:120px}
+}
+@media (max-width:600px){.in-art .in-pieces{grid-template-columns:1fr}}
+.in-art .in-crumb a{display:inline-block;padding:10px 0}
+.in-art .in-crumb{margin-bottom:8px;margin-top:-10px}
+.in-art .in-faq li a{display:inline-block;padding:8px 0}
+.in-art .in-faq li+li{margin-top:2px}
+.in-art .in-more{padding:10px 0}
+.in-art .in-cta .tel{display:inline-block;padding:10px 0}
+@media (max-width:900px){
+  .in-art .in-side,.in-art .in-side-in{display:contents}
+  .in-art .in-toc{order:-1}
+}
+
+/* Sidebar cards get the AP frame */
+.in-art .in-side-in{gap:calc(var(--frame-gap) * 2 + 10px)}
+.in-art .in-toc,.in-art .in-demo{outline:1px solid var(--frame-line);outline-offset:var(--frame-gap)}
+.in-art .in-side{padding-top:var(--frame-gap)}
+.in-art .in-side-in{top:calc(104px + var(--frame-gap))}
+@media (max-width:900px){
+  .in-art .in-toc,.in-art .in-demo{margin:0 var(--frame-gap)}
+}
+
+/* Running band in place of the closing section: two slim rows of the same size */
+.in-run{background:var(--bluestone);overflow:hidden}
+.in-run .ticks{padding:0}
+.in-run .tick{background:none;padding:clamp(14px,1.4vw,20px) 0}
+.in-run .in-run-big .track{animation-duration:70s}
+.in-run .tick span{font-size:clamp(12px,1vw,14px);font-weight:600;letter-spacing:.18em;text-transform:uppercase;line-height:1.4}
+.in-run .in-run-big{padding:clamp(20px,2.2vw,30px) 0}
+.in-run .in-run-big span{color:var(--fleece);font-size:clamp(17px,1.7vw,24px);letter-spacing:-.015em;text-transform:none}
+.in-run .in-run-big .ag{width:clamp(16px,1.5vw,22px);height:clamp(16px,1.5vw,22px)}
+.in-run .in-run-big span em{font-style:normal;color:var(--wheat)}
+.in-run .in-run-small{border-top:1px solid rgba(246,241,232,.14)}
+.in-run .in-run-small span{color:rgba(246,241,232,.72)}
+.in-run .tick .ag{width:12px;height:12px}
+.in-run .in-run-small .ag .arc:nth-child(1){--a:var(--brass);--b:var(--maple)}
+.in-run .in-run-small .ag .arc:nth-child(2){--a:var(--overcast);--b:var(--workshirt)}
+.in-run .in-run-small .ag .arc:nth-child(3){--a:var(--maple);--b:var(--brick)}
+
+/* Keep "Five questions to ask any practice-software vendor" on one line on desktop */
+@media (min-width:901px){.in-art .in-body h2.in-h-one{white-space:nowrap;font-size:clamp(20px,2.05vw,30px)}}
+
+/* Phone number in the demo card */
+.in-art .in-demo .in-tel{justify-self:start;display:inline-block;padding:8px 0 0;font-size:14px;font-weight:600;color:var(--wheat);text-decoration:none}
+.in-art .in-demo .in-tel:hover{text-decoration:underline}
+
+/* Second running row on Overcast (AP light blue) */
+.in-run .in-run-small{background:var(--overcast);border-top:0}
+.in-run .in-run-small span{color:var(--bluestone)}
+.in-run .in-run-small .ag .arc:nth-child(2){--a:var(--workshirt);--b:var(--bluestone)}
