@@ -1,0 +1,23 @@
+/* Xplan alternatives page (xplan-alternatives.html). Builds on site.css, faq.css and partners.css. */
+.xa-short{max-width:60em}
+.xa-lead{font-size:clamp(19px,1.9vw,24px);line-height:1.5;color:var(--bluestone);letter-spacing:-.01em}
+
+.xa-paths{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(28px,4vw,48px)}
+.xa-paths .pc{border:1px solid var(--rule)}
+.xa-h{font-size:17px!important;font-weight:600;color:var(--bluestone);line-height:1.35}
+
+.xa-tw{margin-top:clamp(28px,4vw,48px);overflow-x:auto;border:1px solid var(--rule)}
+.xa-table{width:100%;border-collapse:collapse;min-width:720px;font-size:15px;background:var(--lace)}
+.xa-table th,.xa-table td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--rule);line-height:1.5}
+.xa-table thead th{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);background:var(--fleece)}
+.xa-table tbody th{font-weight:600;color:var(--bluestone);width:22%}
+.xa-table tbody tr:last-child td,.xa-table tbody tr:last-child th{border-bottom:0}
+.xa-table tbody tr:last-child{background:var(--fleece)}
+.xa-note{margin-top:14px;font-size:13.5px;color:var(--workshirt)}
+.xa-note a{color:var(--brick)}
+
+.xa-faq{background:var(--fleece)}
+.pt-sec .pt-offer .pc a{color:var(--brick)}
+
+@media (max-width:900px){.xa-paths{grid-template-columns:1fr}}
+.xa-who h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;line-height:1.1}

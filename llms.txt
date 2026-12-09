@@ -37,6 +37,7 @@ Advice Prosperity was first put to work in a 20-person advice practice in region
 - [Prepare advice](https://adviceprosperity.com.au/advice-engine.html): file notes, fact finds, strategy papers, SOA request packs and review preparation
 - [Pricing](https://adviceprosperity.com.au/pricing.html): full pricing with Microsoft and setup costs
 - [Implementation partners](https://adviceprosperity.com.au/partners.html): Bunya, the IT implementation partner that sets up Advice Prosperity in a practice's Microsoft 365, trains the team and provides tech support, with optional monthly support upgrades and add-ons
+- [Xplan alternatives](https://adviceprosperity.com.au/xplan-alternatives.html): the four main types of Xplan alternative in Australia, three ways practices move on from Xplan, questions to ask, and how Advice Prosperity runs alongside Xplan before seats are retired
 - [FAQ](https://adviceprosperity.com.au/faq.html): answers to common adviser questions about how it works, data and security, Microsoft 365, integrations, pricing and setup
 - [Insights](https://adviceprosperity.com.au/insights/): practical guides for advice practices
   - [How long should a Statement of Advice take?](https://adviceprosperity.com.au/insights/how-long-should-an-soa-take.html)
