@@ -225,3 +225,45 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
 .in-run .in-run-small{background:var(--overcast);border-top:0}
 .in-run .in-run-small span{color:var(--bluestone)}
 .in-run .in-run-small .ag .arc:nth-child(2){--a:var(--workshirt);--b:var(--bluestone)}
+
+/* ===== Ongoing fee article (.in-fee): its own touches on the article system ===== */
+.in-art .in-src h2{counter-increment:none}
+.in-art .in-src h2::before{content:none}
+.in-art .in-body>.note:first-child{margin-bottom:clamp(36px,4vw,52px)}
+.in-fee .in-pieces{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* Consent window timeline */
+.in-win{margin:22px 0 0;padding:clamp(22px,2.4vw,32px);background:var(--bluestone);color:var(--fleece);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px}
+.in-win figcaption{font-size:15px;line-height:1.6;color:rgba(246,241,232,.82)}
+.in-win figcaption strong{display:block;margin-bottom:4px;font-size:18px;color:var(--fleece)}
+.in-win-bar{position:relative;display:grid;grid-template-columns:60fr 150fr;margin-top:clamp(54px,5vw,64px);height:10px;border-radius:5px;background:linear-gradient(90deg,var(--brass),var(--maple) 40%,var(--brick))}
+.in-win-bar span{position:absolute;top:22px;display:flex;flex-direction:column;gap:2px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(246,241,232,.6)}
+.in-win-bar b{font-size:clamp(18px,1.7vw,24px);letter-spacing:-.02em;text-transform:none;color:var(--fleece)}
+.in-win-open{left:0}
+.in-win-close{right:0;text-align:right;align-items:flex-end}
+.in-win-ref{left:calc(60 / 210 * 100%);transform:translateX(-50%);top:auto!important;bottom:22px;align-items:center;text-align:center}
+.in-win-ref b{font-size:13px!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:var(--wheat)!important;white-space:nowrap}
+.in-win-ref::after{content:"";position:absolute;left:50%;top:calc(100% + 6px);width:2px;height:22px;background:var(--fleece);transform:translateX(-50%);border-radius:1px}
+.in-win{padding-bottom:clamp(70px,6vw,84px)}
+
+/* Disclosure checklist */
+.in-fee .in-check{list-style:none;padding:clamp(10px,1.2vw,14px) clamp(22px,2.4vw,32px);margin-top:22px;background:#fff;border-radius:0 var(--card-arch) 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5)}
+.in-fee .in-check li{position:relative;margin:0;padding:12px 0 12px 36px;border-top:1px solid var(--rule);font-size:15.5px;line-height:1.55}
+.in-fee .in-check li:first-child{border-top:0}
+.in-fee .in-check li::before{content:"";position:absolute;left:0;top:14px;width:20px;height:20px;border-radius:50%;background:var(--brick)}
+.in-fee .in-check li::after{content:"";position:absolute;left:7px;top:18px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.in-fee .in-check li::marker{content:none}
+
+/* Workflow as connected steps */
+.in-fee .in-steps{list-style:none;padding:0;margin-top:26px;counter-reset:st}
+.in-fee .in-steps li{counter-increment:st;position:relative;margin:0;padding:0 0 26px 64px;font-size:15.5px;line-height:1.6}
+.in-fee .in-steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:-4px;display:grid;place-items:center;width:42px;height:42px;border-radius:0 14px 0 0;background:var(--bluestone);color:var(--wheat);font-size:13px;font-weight:600;letter-spacing:.06em}
+.in-fee .in-steps li::after{content:"";position:absolute;left:20px;top:44px;bottom:4px;width:2px;background:linear-gradient(var(--frame-line),transparent)}
+.in-fee .in-steps li:last-child{padding-bottom:0}
+.in-fee .in-steps li:last-child::after{display:none}
+.in-fee .in-steps li strong{display:block;margin-bottom:2px;font-size:17px;color:var(--bluestone)}
+
+@media (max-width:600px){
+  .in-fee .in-pieces{grid-template-columns:1fr}
+  .in-fee .in-steps li{padding-left:56px}
+}
