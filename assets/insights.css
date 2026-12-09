@@ -298,3 +298,44 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
 }
 .in-soa .in-ways li{display:block;position:relative;padding-left:44px}
 .in-soa .in-ways li::before{position:absolute;left:0;top:19px}
+
+/* Keep reading with four guides: FAQ card down the left, guides 2x2 */
+.in-more-grid.in-more-four{grid-template-columns:repeat(3,minmax(0,1fr))}
+.in-more-four .in-faq{grid-row:span 2}
+@media (max-width:900px){.in-more-grid.in-more-four{grid-template-columns:repeat(2,minmax(0,1fr))}.in-more-four .in-faq{grid-row:auto;grid-column:1/-1}}
+@media (max-width:600px){.in-more-grid.in-more-four{grid-template-columns:1fr}}
+
+/* ===== Index: all guides as an editorial list with topic filters ===== */
+.in-list .in-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.in-chips{display:flex;flex-wrap:wrap;gap:8px}
+.in-chips button{font:inherit;font-size:13px;font-weight:500;padding:9px 16px;min-height:38px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--bluestone);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.in-chips button:hover{border-color:var(--bluestone)}
+.in-chips button.on{background:var(--bluestone);border-color:var(--bluestone);color:var(--fleece)}
+.in-rows{position:relative;background:#fff;padding:clamp(8px,1vw,14px) clamp(24px,3vw,48px);border-radius:0 calc(var(--card-arch) * 1.4) 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 40px 80px -56px rgba(17,28,38,.5);outline:1px solid var(--frame-line);outline-offset:var(--frame-gap)}
+.in-row{display:grid;grid-template-columns:clamp(170px,16vw,230px) minmax(0,1fr) 44px;gap:clamp(20px,3vw,48px);align-items:center;padding:clamp(24px,2.4vw,32px) 0;border-top:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.in-rows .in-row.first{border-top:0}
+.in-row[hidden]{display:none}
+.in-row-k{display:flex;flex-direction:column;gap:8px;align-self:start;padding-top:6px}
+.in-row-k .in-tile-meta{margin:0}
+.in-row h2{font-size:clamp(20px,1.75vw,26px);line-height:1.18;letter-spacing:-.02em;color:var(--bluestone);transition:color .2s}
+.in-row p{margin-top:8px;font-size:15px;line-height:1.6;max-width:62ch}
+.in-row-go{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;transition:background .25s,border-color .25s,transform .3s var(--ease)}
+.in-row-go::after{content:"\2192";font-size:17px;color:var(--bluestone);transition:color .25s}
+.in-row:hover h2{color:var(--brick)}
+.in-row:hover .in-row-go{background:var(--brick);border-color:var(--brick);transform:translateX(4px)}
+.in-row:hover .in-row-go::after{color:#fff}
+.in-row:focus-visible{outline:2px solid var(--brick);outline-offset:4px}
+@media (max-width:760px){
+  .in-row{grid-template-columns:minmax(0,1fr) 40px;gap:12px 16px}
+  .in-row-k{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:0}
+  .in-row-go{width:40px;height:40px;align-self:start}
+}
+.in-list .in-head,.in-list .in-rows{grid-column:1/-1}
+.in-row-tx{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start}
+.in-row-tx p{margin-top:0}
+@media (max-width:1100px){.in-row-tx{grid-template-columns:1fr;gap:8px}}
+@media (max-width:600px){
+  .in-row{grid-template-columns:1fr}
+  .in-row-go{display:none}
+  .in-chips button{padding:9px 14px}
+}
