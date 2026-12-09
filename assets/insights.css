@@ -255,17 +255,17 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
 .in-fee .in-check li::marker{content:none}
 
 /* Workflow as connected steps */
-.in-fee .in-steps{list-style:none;padding:0;margin-top:26px;counter-reset:st}
-.in-fee .in-steps li{counter-increment:st;position:relative;margin:0;padding:0 0 26px 64px;font-size:15.5px;line-height:1.6}
-.in-fee .in-steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:-4px;display:grid;place-items:center;width:42px;height:42px;border-radius:0 14px 0 0;background:var(--bluestone);color:var(--wheat);font-size:13px;font-weight:600;letter-spacing:.06em}
-.in-fee .in-steps li::after{content:"";position:absolute;left:20px;top:44px;bottom:4px;width:2px;background:linear-gradient(var(--frame-line),transparent)}
-.in-fee .in-steps li:last-child{padding-bottom:0}
-.in-fee .in-steps li:last-child::after{display:none}
-.in-fee .in-steps li strong{display:block;margin-bottom:2px;font-size:17px;color:var(--bluestone)}
+:is(.in-fee,.in-ff) .in-steps{list-style:none;padding:0;margin-top:26px;counter-reset:st}
+:is(.in-fee,.in-ff) .in-steps li{counter-increment:st;position:relative;margin:0;padding:0 0 26px 64px;font-size:15.5px;line-height:1.6}
+:is(.in-fee,.in-ff) .in-steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:-4px;display:grid;place-items:center;width:42px;height:42px;border-radius:0 14px 0 0;background:var(--bluestone);color:var(--wheat);font-size:13px;font-weight:600;letter-spacing:.06em}
+:is(.in-fee,.in-ff) .in-steps li::after{content:"";position:absolute;left:20px;top:44px;bottom:4px;width:2px;background:linear-gradient(var(--frame-line),transparent)}
+:is(.in-fee,.in-ff) .in-steps li:last-child{padding-bottom:0}
+:is(.in-fee,.in-ff) .in-steps li:last-child::after{display:none}
+:is(.in-fee,.in-ff) .in-steps li strong{display:block;margin-bottom:2px;font-size:17px;color:var(--bluestone)}
 
 @media (max-width:600px){
   .in-fee .in-pieces{grid-template-columns:1fr}
-  .in-fee .in-steps li{padding-left:56px}
+  :is(.in-fee,.in-ff) .in-steps li{padding-left:56px}
 }
 
 /* ===== SOA article (.in-soa): its own touches on the article system ===== */
@@ -422,3 +422,19 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
 .in-faq .in-faq-arc{position:absolute;z-index:0;right:0;bottom:0;width:min(62%,230px)}
 .in-more-four .in-faq ul{margin-bottom:28px}
 @media (max-width:900px){.in-faq .in-faq-arc{width:clamp(90px,18vw,130px)}}
+
+/* ===== Fact find guide (.in-ff): its own touches ===== */
+/* What it covers, laid out like a form */
+.in-sheet{margin:24px 0 0;background:#fff;border-radius:0 var(--card-arch) 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5);outline:1px solid var(--frame-line);outline-offset:6px;padding:8px clamp(22px,2.4vw,32px)}
+.in-sheet>div{display:grid;grid-template-columns:clamp(130px,12vw,170px) minmax(0,1fr);gap:18px;padding:15px 0;border-top:1px dashed color-mix(in srgb,var(--wheat) 70%,transparent)}
+.in-sheet>div:first-child{border-top:0}
+.in-sheet dt{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);padding-top:4px}
+.in-sheet dd{margin:0;font-size:15px;line-height:1.6;color:var(--ink)}
+/* Captured three times */
+.in-thrice{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,2.4vw,30px);align-items:start;margin-top:22px;padding:clamp(22px,2.4vw,30px);background:var(--lace);border-left:3px solid var(--brick);border-radius:0 var(--card-arch) 0 0}
+.in-thrice-n{font-size:clamp(46px,4.6vw,64px);font-weight:700;line-height:.9;letter-spacing:-.04em;color:var(--brick)}
+.in-thrice p{margin:0}
+@media (max-width:600px){
+  .in-sheet>div{grid-template-columns:1fr;gap:4px}
+  .in-thrice{grid-template-columns:1fr;gap:8px}
+}
