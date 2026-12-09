@@ -386,3 +386,39 @@ a:hover .in-ft em::after{background:var(--brick);border-color:var(--brick);color
   .in-sign-ways em{display:none}
   .in-sign-ways b{white-space:normal}
 }
+
+/* ===== Paraplanner guide (.in-brief): its own touches ===== */
+/* Why briefs come back: each gap as a returned query */
+.in-brief .in-gaps{list-style:none;padding:0;margin-top:22px;display:grid;gap:10px}
+.in-brief .in-gaps li{position:relative;margin:0;padding:16px 20px 16px 62px;background:var(--lace);border-radius:0 18px 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06);font-size:15.5px;line-height:1.55}
+.in-brief .in-gaps li::first-letter{text-transform:uppercase}
+.in-brief .in-gaps li::before{content:"?";position:absolute;left:18px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--brick);color:var(--brick);font-weight:700;font-size:14px}
+
+/* The request pack as a document with a folder tab */
+.in-pack{margin:24px 0 0;background:#fff;border-radius:0 var(--card-arch) 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5);outline:1px solid var(--frame-line);outline-offset:6px;overflow:hidden}
+.in-pack figcaption{display:flex;justify-content:space-between;gap:16px;padding:14px clamp(22px,2.4vw,32px);background:var(--bluestone);color:var(--wheat);font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.in-pack figcaption span:last-child{color:rgba(246,241,232,.6)}
+.in-pack ol{list-style:none;counter-reset:pk;padding:6px clamp(22px,2.4vw,32px) 10px;margin:0}
+.in-pack li{counter-increment:pk;position:relative;margin:0;padding:16px 0 16px 50px;border-top:1px solid var(--rule);font-size:15px;line-height:1.6}
+.in-pack li:first-child{border-top:0}
+.in-pack li::before{content:counter(pk,decimal-leading-zero);position:absolute;left:0;top:17px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--brick)}
+.in-pack li strong{display:block;margin-bottom:2px;font-size:16.5px;color:var(--bluestone)}
+
+/* Pre-send checklist: empty boxes to tick */
+.in-brief .in-boxes{list-style:none;padding:clamp(18px,2vw,26px) clamp(22px,2.4vw,32px);margin-top:22px;background:var(--bluestone);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px}
+.in-brief .in-boxes li{position:relative;margin:0;padding:13px 0 13px 40px;border-top:1px solid rgba(246,241,232,.12);font-size:15.5px;line-height:1.5;color:var(--fleece)}
+.in-brief .in-boxes li:first-child{border-top:0}
+.in-brief .in-boxes li::before{content:"";position:absolute;left:0;top:14px;width:20px;height:20px;border-radius:5px;border:1.5px solid var(--wheat)}
+@media (max-width:600px){
+  .in-brief .in-gaps li{padding-left:56px}
+  .in-pack li{padding-left:40px}
+}
+
+/* FAQ card in Keep reading: AP arcs fill the tall card */
+.in-art .in-faq{position:relative;overflow:hidden;display:flex;flex-direction:column}
+.in-art .in-faq>*{position:relative;z-index:1}
+.in-art .in-faq .in-more{margin-top:auto;align-self:flex-start}
+.in-art .in-faq ul+.in-more{margin-top:auto}
+.in-faq .in-faq-arc{position:absolute;z-index:0;right:0;bottom:0;width:min(62%,230px)}
+.in-more-four .in-faq ul{margin-bottom:28px}
+@media (max-width:900px){.in-faq .in-faq-arc{width:clamp(90px,18vw,130px)}}
