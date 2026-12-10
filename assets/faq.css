@@ -144,3 +144,16 @@
 @media (max-width:900px){
   .fq-pop{width:auto;max-width:none;margin:var(--frame-gap) var(--frame-gap) 40px}
 }
+
+/* Closing: a Bluestone card at the end of the questions, in place of the shared photo band */
+.fq-ask{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:24px 32px;flex-wrap:wrap;margin-top:clamp(40px,5vw,64px);padding:clamp(30px,3.4vw,46px) clamp(170px,18vw,230px) clamp(30px,3.4vw,46px) clamp(26px,3vw,44px);background:var(--bluestone);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px;scroll-margin-top:100px}
+.fq-ask-tx{position:relative;z-index:1}
+.fq-ask-k{display:block;margin-bottom:10px;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--wheat)}
+.fq-ask h2{margin:0;font-size:clamp(26px,2.8vw,38px);letter-spacing:-.03em;line-height:1.1;color:#fff}
+.fq-ask .btn{position:relative;z-index:1}
+.fq-ask .arc.ring:nth-child(2){--a:rgba(246,241,232,.16);--b:rgba(246,241,232,.08)}
+.fq-ask-arc{width:clamp(130px,15vw,190px);right:0;bottom:0}
+@media (max-width:600px){
+  .fq-ask{padding:28px 24px 110px}
+  .fq-ask-arc{width:96px}
+}
