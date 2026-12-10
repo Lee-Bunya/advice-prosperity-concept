@@ -789,3 +789,20 @@ html:not(.js) .in-arcs .a-lab{opacity:1}
 .in-fn .fn-rows{background:none}
 .in-fn .in-pull-after{text-wrap:wrap;max-width:none}
 @media (min-width:1101px){.in-fn .in-pull-after{font-size:15.5px;color:var(--workshirt)}}
+
+/* Sign-off card, tighter: no icon, less padding, rows sized to their content */
+.in-sign-card{padding:clamp(32px,3.6vw,56px) clamp(28px,4vw,64px);gap:clamp(28px,4vw,64px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+.in-sign-tx h2{font-size:clamp(30px,3vw,44px)}
+.in-sign-tx>p:last-child{margin-top:14px;font-size:15.5px}
+.in-sign-ways{margin:0 clamp(56px,6vw,96px) 0 0!important;padding:2px 22px}
+.in-sign-ways a{padding:14px 0}
+.in-sign-ways b{margin-top:2px;font-size:clamp(15.5px,1.15vw,17.5px)}
+.in-sign-ways em{width:34px;height:34px}
+.in-sign-ways a{grid-template-columns:minmax(0,1fr) 34px}
+.in-sign-card .arcset{width:clamp(72px,6vw,96px)}
+@media (max-width:1100px){
+  .in-sign-card{grid-template-columns:1fr;padding-bottom:clamp(96px,12vw,130px)}
+  .in-sign-ways{margin-right:0!important}
+  .in-sign-card .arcset{width:clamp(72px,11vw,110px)}
+}
+@media (max-width:600px){.in-sign-card{padding:32px 20px 100px}}
