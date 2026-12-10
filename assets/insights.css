@@ -666,3 +666,82 @@ html:not(.js) .in-arcs .a-lab{opacity:1}
 .in-risk .in-arcs .t-pill{x:189px;y:60px;width:164px;height:30px;rx:15px}
 .in-risk .in-arcs .t-j{font-size:13.5px;transform:none}
 .in-risk .in-arcs .t-j{y:75px;font-size:13.5px!important;transform:none!important;letter-spacing:0}
+
+/* CRM guide */
+/* three kinds: one framed card, three columns, each marked with its own arc */
+.in-crm .in-kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;background:#fff;border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px;box-shadow:0 30px 60px -48px rgba(17,28,38,.5)}
+.in-crm .in-kind{position:relative;display:flex;flex-direction:column;padding:clamp(22px,2.4vw,30px) clamp(18px,2vw,26px) clamp(20px,2.2vw,26px)}
+.in-crm .in-kind+.in-kind{border-left:1px solid var(--rule)}
+.in-crm .in-kind-arc{display:block;width:44px;height:44px;margin-bottom:18px;border-radius:0 44px 0 0;background:linear-gradient(135deg,var(--a),var(--b));-webkit-mask:radial-gradient(circle at 0 100%,transparent 21px,#000 22px);mask:radial-gradient(circle at 0 100%,transparent 21px,#000 22px)}
+.in-crm .k1{--a:var(--brass);--b:var(--maple)}
+.in-crm .k2{--a:var(--maple);--b:var(--brick)}
+.in-crm .k3{--a:var(--overcast);--b:var(--workshirt)}
+.in-crm .in-kind h3{margin:0 0 10px;font-size:18px;line-height:1.3;letter-spacing:-.015em;color:var(--bluestone)}
+.in-crm .in-kind p{margin:0 0 18px;font-size:15px;line-height:1.6}
+.in-crm .in-kind-eg{margin-top:auto;padding-top:16px;border-top:1px dashed var(--rule)}
+.in-crm .in-kind-eg>span{display:block;margin-bottom:9px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)}
+.in-crm .in-kind-eg ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.in-crm .in-kind-eg li{margin:0;padding:4px 11px;border-radius:999px;background:var(--fleece);font-size:13px;font-weight:500;color:var(--bluestone);line-height:1.5}
+/* what to look for: the household record is the foundation, six features build on it */
+.in-crm .in-look{list-style:none;padding:0;margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:lk}
+.in-crm .in-look li{counter-increment:lk;position:relative;margin:0;padding:20px 22px 20px 62px;background:#fff;border-radius:0 22px 0 0;box-shadow:0 0 0 1px rgba(27,42,56,.06),0 30px 60px -48px rgba(17,28,38,.5);font-size:15px;line-height:1.6}
+.in-crm .in-look li::before{content:counter(lk,decimal-leading-zero);position:absolute;left:22px;top:22px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--brick)}
+.in-crm .in-look li strong{display:block;margin-bottom:4px;font-size:16.5px;letter-spacing:-.01em;color:var(--bluestone)}
+.in-crm .in-look li:first-child{grid-column:1/-1;overflow:hidden;padding:clamp(24px,2.6vw,32px) clamp(24px,2.6vw,32px) clamp(24px,2.6vw,32px) 76px;background:var(--bluestone);color:color-mix(in srgb,var(--fleece) 82%,transparent);border-radius:0 var(--card-arch) 0 0;font-size:16px}
+.in-crm .in-look li:first-child::before{left:30px;top:clamp(28px,2.9vw,36px);color:var(--brass)}
+.in-crm .in-look li:first-child strong{font-size:clamp(19px,1.7vw,22px);color:#fff;margin-bottom:6px}
+.in-crm .in-look li:first-child::after{content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;border-radius:0 150px 0 0;transform:rotate(0);background:linear-gradient(135deg,var(--brass),var(--maple));opacity:.9;-webkit-mask:radial-gradient(circle at 0 100%,transparent 58px,#000 59px,#000 74px,transparent 75px,transparent 89px,#000 90px);mask:radial-gradient(circle at 0 100%,transparent 58px,#000 59px,#000 74px,transparent 75px,transparent 89px,#000 90px)}
+.in-crm .in-look li:first-child{padding-right:clamp(120px,14vw,150px)}
+/* vendor questions: a scorecard to take into the demo */
+.in-crm .in-vq{list-style:none;margin-top:24px;padding:clamp(10px,1.2vw,14px) clamp(24px,2.6vw,34px);counter-reset:vq;background:var(--bluestone);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px}
+.in-crm .in-vq li{counter-increment:vq;display:grid;grid-template-columns:44px 150px minmax(0,1fr);align-items:baseline;gap:0 10px;margin:0;padding:17px 0;border-top:1px solid rgba(246,241,232,.12)}
+.in-crm .in-vq li:first-child{border-top:0}
+.in-crm .in-vq li::before{content:counter(vq,decimal-leading-zero);font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--brass)}
+.in-crm .in-vq-k{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--overcast)}
+.in-crm .in-vq-q{font-size:15.5px;line-height:1.55;color:var(--fleece)}
+/* Microsoft 365 callout */
+.in-crm .in-m365{position:relative;margin-top:22px;padding:clamp(22px,2.4vw,30px) clamp(24px,2.6vw,34px);background:var(--lace);border-radius:0 var(--card-arch) 0 0;border-left:3px solid var(--brick)}
+.in-crm .in-m365 p{margin:0;font-size:16px;line-height:1.7}
+@media (max-width:1100px){
+  .in-crm .in-kinds{grid-template-columns:1fr}
+  .in-crm .in-kind+.in-kind{border-left:0;border-top:1px solid var(--rule)}
+  .in-crm .in-kind{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:20px}
+  .in-crm .in-kind-arc{grid-row:1/4;margin:2px 0 0}
+  .in-crm .in-kind-eg{margin-top:0}
+}
+@media (max-width:760px){
+  .in-crm .in-vq li{grid-template-columns:36px minmax(0,1fr)}
+  .in-crm .in-vq-k{grid-column:2;margin-bottom:4px}
+  .in-crm .in-vq-q{grid-column:2}
+}
+@media (max-width:600px){
+  .in-crm .in-look{grid-template-columns:1fr}
+  .in-crm .in-look li:first-child{padding:24px 22px 96px 62px}
+  .in-crm .in-look li:first-child::before{left:22px;top:28px}
+  .in-crm .in-look li:first-child::after{right:-30px;bottom:-30px;width:120px;height:120px}
+  .in-crm .in-kind{grid-template-columns:1fr}
+  .in-crm .in-kind-arc{grid-row:auto;margin-bottom:14px;width:36px;height:36px}
+}
+
+/* CRM v2: real AP arcs on the record card; column marks are a gradient rule and numeral */
+.in-crm .in-look li:first-child::after{content:none}
+.in-crm .in-look-arc{width:clamp(110px,13vw,150px);right:0;bottom:0;z-index:0}
+.in-crm .in-look li:first-child>*:not(.arcset){position:relative;z-index:1}
+.in-crm .in-look li:first-child .arc.ring:nth-child(2){--a:rgba(246,241,232,.16);--b:rgba(246,241,232,.08)}
+.in-crm .in-kinds{overflow:hidden}
+.in-crm .in-kind{padding-top:clamp(26px,2.8vw,34px)}
+.in-crm .in-kind::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--a),var(--b))}
+.in-crm .in-kind-n{display:block;margin-bottom:14px;font-size:clamp(30px,2.6vw,38px);font-weight:500;line-height:1;letter-spacing:-.03em;background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:1100px){
+  .in-crm .in-kind{display:flex;grid-template-columns:none}
+  .in-crm .in-kind+.in-kind{border-top:0}
+  .in-crm .in-kind-eg{margin-top:4px}
+}
+@media (max-width:600px){
+  .in-crm .in-look li:first-child{padding-bottom:24px;padding-right:96px}
+  .in-crm .in-look-arc{width:92px}
+}
+@media (max-width:600px){
+  .in-crm .in-look li:first-child{padding:24px 22px 88px 62px}
+  .in-crm .in-look-arc{width:84px}
+}
