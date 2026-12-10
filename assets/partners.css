@@ -155,3 +155,20 @@
 }
 @media (min-width:1101px){.pt-sign-card{align-items:center}.pt-sign-ways{margin:0 clamp(40px,5vw,80px) 0 0}}
 .pt-facts a{display:inline-block;padding:6px 0;margin:-6px 0}
+
+/* Sign-off card, tighter: less padding, rows sized to their content */
+.pt-sign-card{padding:clamp(32px,3.6vw,56px) clamp(28px,4vw,64px);gap:clamp(28px,4vw,64px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+.pt-sign-tx h2{font-size:clamp(30px,3vw,44px)}
+.pt-sign-tx p{margin-top:14px;font-size:15.5px}
+.pt-sign-ways{margin:0 clamp(56px,6vw,96px) 0 0!important;padding:2px 22px}
+.pt-sign-ways a{padding:14px 0;grid-template-columns:minmax(0,1fr) 34px}
+.pt-sign-ways b{margin-top:2px;font-size:clamp(15.5px,1.15vw,17.5px)}
+.pt-sign-ways em{width:34px;height:34px}
+.pt-sign-card .arcset{width:clamp(72px,6vw,96px)}
+@media (max-width:1100px){
+  .pt-sign-card{grid-template-columns:1fr;padding-bottom:clamp(96px,12vw,130px)}
+  .pt-sign-ways{margin-right:0!important}
+  .pt-sign-card .arcset{width:clamp(72px,11vw,110px)}
+}
+@media (max-width:600px){.pt-sign-card{padding:32px 20px 100px}}
+
