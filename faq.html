@@ -267,8 +267,8 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="assets/site.css?v=202611260825">
-<link rel="stylesheet" href="assets/faq.css?v=202611260825">
+<link rel="stylesheet" href="assets/site.css?v=202612101109">
+<link rel="stylesheet" href="assets/faq.css?v=202612101109">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -301,9 +301,9 @@
   <div class="wrap"><div class="phero-tx">
     <div class="eyebrow rv">FAQ</div>
     <h1 class="rv">Questions advisers ask.<span>Answered plainly.</span></h1>
-    <p class="lede rv">How Advice Prosperity works, where your client data lives, what it costs and how you get started. Can&rsquo;t see your question? Ask us in a demo.</p>
+    <p class="lede rv">How Advice Prosperity works, where your client data lives, what it costs and how you get started.</p>
     <div class="cta rv"><a class="btn on-dark" href="demo.html">Book a demo</a><a class="btn ghost fq-ghost" href="pricing.html">See pricing</a></div>
-  </div></div>
+  </div><aside class="fq-pop rv" style="--d:.15s" aria-label="Quick answers"><div class="fq-pop-k">Quick answers</div><ol><li><a href="#how-much-does-advice-prosperity-cost"><small>Cost</small><b>A$5.50 per client, per month</b><span>Unlimited users. Before GST.</span><em>Full answer</em></a></li><li><a href="#where-is-our-client-data-stored"><small>Your data</small><b>Stays in your own Microsoft&nbsp;365</b><span>Not on our servers.</span><em>Full answer</em></a></li><li><a href="#how-much-faster-is-advice-with-advice-prosperity"><small>Speed</small><b>21 business days to 30 minutes</b><span>Of preparation, approved by your people.</span><em>Full answer</em></a></li><li><a href="#does-it-replace-our-paraplanners"><small>Paraplanners</small><b>Not replaced</b><span>They get a complete, approved pack.</span><em>Full answer</em></a></li></ol></aside></div>
   <div class="arcset br" aria-hidden="true"><div class="arc ring o-br g-brass-maple"></div><div class="arc ring o-br"></div><div class="arc o-br g-overcast-workshirt"></div></div>
 </section>
 
@@ -312,7 +312,7 @@
     <nav class="fq-nav" aria-label="FAQ topics">
       <div class="fq-nav-k">Topics</div>
       <ul><li><a href="#about-advice-prosperity">About Advice Prosperity<small>3</small></a></li><li><a href="#how-it-works">How it works<small>8</small></a></li><li><a href="#your-data-and-your-systems">Your data and your systems<small>6</small></a></li><li><a href="#pricing-and-getting-started">Pricing and getting started<small>7</small></a></li></ul>
-      <a class="fq-nav-call" href="tel:1300286922">Prefer to talk? <b>1300 286 922</b></a>
+      <div class="fq-nav-talk"><span>Prefer to talk?</span><a href="tel:1300286922"><b>1300 286 922</b></a><a href="mailto:enquiries@adviceprosperity.com.au"><b>enquiries@<wbr>adviceprosperity.com.au</b></a></div>
     </nav>
     <div class="fq-list">
     <div class="fq-group" id="about-advice-prosperity">
@@ -375,25 +375,15 @@
       <details class="fq" id="how-do-we-see-advice-prosperity"><summary><h3>How do we see Advice Prosperity?</h3><i aria-hidden="true"></i></summary>
         <div class="fq-a"><p>Book a 30-minute demo on a video call with someone who has worked in an advice practice. We&rsquo;ll walk a client through from first meeting to signed advice, the way your practice would. <a href="demo.html">Book a demo</a> or call <a href="tel:1300286922">1300&nbsp;286&nbsp;922</a>.</p></div></details>
     </div>
+    <div class="fq-ask rv" id="demo">
+      <div class="fq-ask-tx"><span class="fq-ask-k">Can&rsquo;t see your question?</span><h2>Ask us in a demo.</h2></div>
+      <a class="btn on-dark" href="demo.html">Book a demo</a>
+      <div class="arcset br fq-ask-arc" aria-hidden="true"><div class="arc ring o-br g-brass-maple"></div><div class="arc ring o-br"></div><div class="arc o-br g-overcast-workshirt"></div></div>
+    </div>
     </div>
   </div>
 </section>
 
-<section class="close" id="demo">
-  <div class="wrap">
-    <div class="close-tx">
-      <svg class="close-ic rv" viewBox="0 0 100 100" aria-hidden="true"><use href="#ap-icon"/></svg>
-      <p class="tagline light rv">Built by advisers, for advisers.</p>
-      <h2 class="rv">Less admin. <span>More time to grow.</span></h2>
-      <p class="rv">Give your clients back their adviser.<br>Book 30 minutes and we&rsquo;ll walk a client through the system the way your practice would.</p>
-      <div class="cta rv"><a class="btn on-dark" href="demo.html">Book a demo</a><a class="tel" href="tel:1300286922">Call 1300 286 922</a><a class="tel mail" href="mailto:enquiries@adviceprosperity.com.au">enquiries@adviceprosperity.com.au</a></div>
-    </div>
-    <div class="close-ph">
-      <div class="ph"><img src="assets/photos/p42.webp" alt="A client smiling across the table during a meeting with her adviser" loading="lazy" style="object-position:42% 40%"></div>
-      <div class="arcset tr g-brass-maple close-arc"><div class="arc ring o-tr"></div><div class="arc ring o-tr"></div><div class="arc o-tr"></div></div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -420,6 +410,16 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=202611260825"></script>
+<script src="assets/site.js?v=202612101109"></script>
+<script>
+/* FAQ: highlight the topic in view (Dana, design pass) */
+(function(){var links=[].slice.call(document.querySelectorAll('.fq-nav li a'));if(!('IntersectionObserver' in window)||!links.length)return;
+var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[e.target.id];if(a)a.classList.add('on')}})},{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('.fq-group').forEach(function(g){io.observe(g)})})();
+(function(){function openHash(h){if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el&&el.tagName==='DETAILS'){el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'})}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var el=document.getElementById(a.getAttribute('href').slice(1));if(el&&el.tagName==='DETAILS'){e.preventDefault();history.replaceState(null,'',a.getAttribute('href'));openHash(a.getAttribute('href'))}});
+if(location.hash)openHash(location.hash)})();
+</script>
 </body>
 </html>
