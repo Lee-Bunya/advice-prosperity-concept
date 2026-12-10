@@ -745,3 +745,47 @@ html:not(.js) .in-arcs .a-lab{opacity:1}
   .in-crm .in-look li:first-child{padding:24px 22px 88px 62px}
   .in-crm .in-look-arc{width:84px}
 }
+
+/* File notes guide */
+/* the note itself: a sheet of paper with a margin rule and a Bluestone header */
+.in-fn .in-note{position:relative;margin-top:24px;background:#fff;border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px;box-shadow:0 30px 60px -44px rgba(17,28,38,.55);overflow:hidden}
+.in-fn .fn-head{display:flex;align-items:center;justify-content:space-between;padding:18px clamp(22px,2.6vw,34px);background:var(--bluestone)}
+.in-fn .fn-title{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--wheat)}
+.in-fn .fn-tag{width:46px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--brass),var(--maple))}
+.in-fn .fn-rows{list-style:none;margin:0;padding:6px clamp(22px,2.6vw,34px) 10px clamp(70px,7vw,92px);counter-reset:fn;position:relative;background:repeating-linear-gradient(180deg,transparent 0 31px,color-mix(in srgb,var(--overcast) 22%,transparent) 31px 32px)}
+.in-fn .fn-rows::before{content:"";position:absolute;top:0;bottom:0;left:clamp(52px,5.4vw,70px);width:1px;background:color-mix(in srgb,var(--brick) 45%,transparent)}
+.in-fn .fn-rows li{counter-increment:fn;position:relative;display:grid;grid-template-columns:clamp(150px,15vw,190px) minmax(0,1fr);gap:4px 22px;margin:0;padding:18px 0;border-top:1px solid var(--rule);background:#fff}
+.in-fn .fn-rows li:first-child{border-top:0}
+.in-fn .fn-rows li::before{content:counter(fn,decimal-leading-zero);position:absolute;left:calc(-1 * clamp(48px,5vw,62px));top:20px;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--brick)}
+.in-fn .fn-k{font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--bluestone)}
+.in-fn .fn-v{font-size:15px;line-height:1.6}
+/* common gaps: each one struck through with a brick mark */
+.in-fn .in-gapx{list-style:none;margin-top:22px;padding:0;display:grid;gap:10px}
+.in-fn .in-gapx li{position:relative;margin:0;padding:16px 20px 16px 58px;background:var(--lace);border-radius:0 18px 0 0;font-size:15.5px;line-height:1.55;color:var(--bluestone)}
+.in-fn .in-gapx li::before{content:"";position:absolute;left:20px;top:17px;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--brick);background:linear-gradient(45deg,transparent 46%,var(--brick) 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,var(--brick) 46% 54%,transparent 54%);background-size:12px 12px;background-position:center;background-repeat:no-repeat}
+/* same day: a Bluestone card with a brass thread joining the steps */
+.in-fn .in-day{list-style:none;margin-top:24px;padding:clamp(26px,2.8vw,36px) clamp(24px,2.6vw,36px);counter-reset:dy;background:var(--bluestone);border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:6px}
+.in-fn .in-day li{counter-increment:dy;position:relative;margin:0;padding:0 0 26px 62px;font-size:15.5px;line-height:1.6;color:color-mix(in srgb,var(--fleece) 80%,transparent)}
+.in-fn .in-day li:last-child{padding-bottom:0}
+.in-fn .in-day li::before{content:counter(dy);position:absolute;left:0;top:-4px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--brass);font-size:14px;font-weight:600;color:var(--brass);background:var(--bluestone);z-index:1}
+.in-fn .in-day li:not(:last-child)::after{content:"";position:absolute;left:18px;top:34px;bottom:-2px;width:1.5px;background:linear-gradient(180deg,var(--brass),color-mix(in srgb,var(--brass) 25%,transparent))}
+.in-fn .in-day li strong{color:#fff}
+.in-fn .in-day li:last-child::before{background:linear-gradient(135deg,var(--brass),var(--maple));border-color:transparent;color:var(--bluestone)}
+/* why it matters: pull quote */
+.in-fn .in-pull{position:relative;margin:24px 0 18px;padding:6px 0 6px clamp(46px,4.6vw,62px)}
+.in-fn .in-pull::before{content:"\201C";position:absolute;left:0;top:-12px;font-size:clamp(70px,6vw,92px);line-height:1;font-weight:600;background:linear-gradient(135deg,var(--brass),var(--maple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.in-fn .in-pull p{margin:0;font-size:clamp(21px,2vw,27px);line-height:1.35;letter-spacing:-.02em;font-weight:500;color:var(--bluestone)}
+@media (max-width:760px){
+  .in-fn .fn-rows{padding-left:56px;background:none}
+  .in-fn .fn-rows::before{left:40px}
+  .in-fn .fn-rows li{grid-template-columns:1fr}
+  .in-fn .fn-rows li::before{left:-46px;top:21px}
+}
+@media (max-width:600px){
+  .in-fn .in-day li{padding-left:52px}
+  .in-fn .in-gapx li{padding-left:52px}
+  .in-fn .in-gapx li::before{left:16px}
+}
+.in-fn .fn-rows{background:none}
+.in-fn .in-pull-after{text-wrap:wrap;max-width:none}
+@media (min-width:1101px){.in-fn .in-pull-after{font-size:15.5px;color:var(--workshirt)}}
