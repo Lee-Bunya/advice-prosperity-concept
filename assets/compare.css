@@ -174,3 +174,20 @@
 .xa-paths{gap:calc(var(--frame-gap) * 2 + clamp(14px,1.6vw,24px))}
 .xa-tw+.xa-note{margin-top:calc(var(--frame-gap) + 16px)}
 .xa-path-ap{padding-bottom:clamp(84px,7vw,104px)}.xa-path-ap .arcset{width:clamp(72px,6vw,92px)}
+
+/* Sign-off card, tighter: less padding, rows sized to their content */
+.xa-sign-card{padding:clamp(32px,3.6vw,56px) clamp(28px,4vw,64px);gap:clamp(28px,4vw,64px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+.xa-sign-tx h2{font-size:clamp(30px,3vw,44px)}
+.xa-sign-tx p{margin-top:14px;font-size:15.5px}
+.xa-sign-ways{margin:0 clamp(56px,6vw,96px) 0 0!important;padding:2px 22px}
+.xa-sign-ways a{padding:14px 0;grid-template-columns:minmax(0,1fr) 34px}
+.xa-sign-ways b{margin-top:2px;font-size:clamp(15.5px,1.15vw,17.5px)}
+.xa-sign-ways em{width:34px;height:34px}
+.xa-sign-card .arcset{width:clamp(72px,6vw,96px)}
+@media (max-width:1100px){
+  .xa-sign-card{grid-template-columns:1fr;padding-bottom:clamp(96px,12vw,130px)}
+  .xa-sign-ways{margin-right:0!important}
+  .xa-sign-card .arcset{width:clamp(72px,11vw,110px)}
+}
+@media (max-width:600px){.xa-sign-card{padding:32px 20px 100px}}
+
