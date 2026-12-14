@@ -172,3 +172,6 @@
 }
 @media (max-width:600px){.pt-sign-card{padding:32px 20px 100px}}
 
+
+/* Who does what: the light frame round the four parts, as on the photos and cards elsewhere */
+.pt-stack{border-radius:0 var(--card-arch) 0 0;outline:1px solid var(--frame-line);outline-offset:var(--frame-gap)}
