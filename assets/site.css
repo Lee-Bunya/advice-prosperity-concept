@@ -1496,3 +1496,52 @@ body:has(.pp-prep) .next-note.now::before{background:var(--brick);box-shadow:0 0
 .form-done h3{font-size:clamp(26px,2.6vw,36px);color:var(--bluestone)}
 .form-done p{margin-top:12px;font-size:16px;color:var(--ink)}
 .form-done a{color:var(--bluestone);font-weight:600}
+/* Command centre award card: the Regional Prosperity icon in the bottom right */
+.pp-award-rp b,.pp-award-rp .pp-award-s{padding-right:clamp(46px,4.2vw,60px)}
+.pp-award-ic{position:absolute;right:clamp(24px,2.6vw,36px);bottom:clamp(24px,2.6vw,36px);width:auto;height:clamp(44px,4vw,58px)}
+/* Command centre hero: the Monday card as a small live dashboard */
+.pp-dash{gap:0;padding:clamp(24px,2.2vw,32px) clamp(22px,2vw,28px) clamp(22px,2vw,28px)}
+.pp-dash>div{flex:none;display:block;padding:0;border:0}
+.pp-dash .pp-dash-hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--wheat)}
+.pp-dash .pp-dash-hd small{padding:0;font-size:11px;letter-spacing:.14em}
+.pp-dash-hd em{display:inline-flex;align-items:center;gap:7px;font-style:normal;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--wheat)}
+.pp-dash-hd em::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--maple);box-shadow:0 0 0 3px rgba(232,103,62,.22)}
+.pp-dash .pp-dash-big{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:14px;padding:clamp(18px,1.8vw,24px) 0}
+.pp-dash .pp-dash-big b{font-size:clamp(52px,4.4vw,72px)}
+.pp-dash-big span{display:block;font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:rgba(246,241,232,.72)}
+.pp-dash-big i{display:inline-block;margin-top:8px;padding:4px 10px;border-radius:999px;background:rgba(200,174,134,.14);border:1px solid rgba(200,174,134,.35);font-style:normal;font-size:11.5px;font-weight:600;color:var(--wheat);white-space:nowrap}
+.pp-dash .pp-dash-wk{padding:clamp(16px,1.6vw,20px) 0;border-top:1px solid rgba(168,192,210,.22)}
+.pp-dash-wk-hd{display:flex;justify-content:space-between;align-items:baseline}
+.pp-dash-wk-hd span{font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:rgba(246,241,232,.72)}
+.pp-dash .pp-dash-wk-hd b{font-size:26px;line-height:1;letter-spacing:-.03em}
+.pp-bars{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;height:clamp(64px,6vw,84px);margin:14px 0 0;padding:0}
+.pp-bars li{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%;margin:0}
+.pp-bars i{display:block;width:100%;height:calc(var(--h) * (100% - 18px));border-radius:4px 4px 0 0;background:rgba(168,192,210,.32)}
+.pp-bars li.on i{background:linear-gradient(180deg,var(--brass),var(--maple))}
+.pp-bars span{font-size:10.5px;font-weight:600;letter-spacing:.08em;color:rgba(246,241,232,.55)}
+.pp-bars li.on span{color:var(--wheat)}
+.pp-dash .pp-dash-ft{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid rgba(168,192,210,.22)}
+.pp-dash-ft span{font-size:11px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:rgba(246,241,232,.72)}
+.pp-dash-meter{height:6px;border-radius:3px;background:rgba(168,192,210,.22);overflow:hidden}
+.pp-dash-meter i{display:block;width:calc(var(--p) * 100%);height:100%;border-radius:3px;background:linear-gradient(90deg,var(--brass),var(--maple))}
+.pp-dash .pp-dash-ft b{font-size:16px;line-height:1;letter-spacing:-.01em;-webkit-text-fill-color:currentColor;background:none;color:var(--fleece)}
+.pp-dash-ft b small{padding:0;font-size:12px;letter-spacing:0;color:rgba(246,241,232,.55)}
+/* reset the older stat-tile rules inside the dashboard */
+.pp-dash div{flex:initial;flex-direction:initial;justify-content:initial;gap:initial;padding:0;border:0}
+.pp-dash>div{flex:none}
+.pp-dash .pp-dash-hd{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:10px;padding:0 0 14px;border-bottom:1px solid var(--wheat)}
+.pp-dash .pp-dash-big{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;padding:clamp(14px,1.4vw,20px) 0}
+.pp-dash .pp-dash-big>div{display:block}
+.pp-dash .pp-dash-big b{font-size:clamp(46px,3.8vw,62px)}
+.pp-dash .pp-dash-wk{display:block;padding:clamp(12px,1.2vw,16px) 0;border-top:1px solid rgba(168,192,210,.22)}
+.pp-dash .pp-dash-wk-hd{display:flex;flex-direction:row;justify-content:space-between;align-items:baseline}
+.pp-dash .pp-dash-meter{display:block;height:6px;border-radius:3px;background:rgba(168,192,210,.22)}
+.pp-dash .pp-dash-ft{display:grid;margin-top:auto;padding:14px 0 0;border-top:1px solid rgba(168,192,210,.22)}
+.pp-bars{height:clamp(52px,4.6vw,70px);margin-top:12px}
+.pp-dash .pp-dash-big i{margin-top:6px}
+.pp-dash-hd em{gap:0}
+.pp-dash .pp-dash-ft b{white-space:nowrap}
+.pp-dash .pp-dash-ft b small{display:inline;padding:0}
+/* the week chart takes up any spare height, so the card never has a gap */
+.pp-dash .pp-dash-wk{flex:1 1 auto;display:flex;flex-direction:column}
+.pp-dash .pp-bars{flex:1 1 auto;height:auto;min-height:52px;max-height:150px}
