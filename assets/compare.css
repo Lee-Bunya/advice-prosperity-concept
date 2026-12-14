@@ -52,7 +52,6 @@
 .xl-bar span{position:absolute;top:0;bottom:0;left:var(--s);right:calc(100% - var(--e));border-radius:5px}
 .xl-x{background:var(--workshirt)}
 .xl-n{background:linear-gradient(90deg,var(--brass),var(--maple))}
-.xl-thin{top:2px!important;bottom:2px!important}
 .xl-fade{background:linear-gradient(90deg,var(--workshirt) 30%,color-mix(in srgb,var(--workshirt) 0%,transparent))}
 .xl-grow{background:linear-gradient(90deg,color-mix(in srgb,var(--brass) 0%,transparent),var(--brass) 45%,var(--maple))}
 .xl-time{display:flex;justify-content:space-between;margin:2px 0 0 54px;font-size:11px;color:var(--workshirt)}
