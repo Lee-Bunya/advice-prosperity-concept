@@ -150,7 +150,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="assets/site.css?v=202612070856">
+<link rel="stylesheet" href="assets/site.css?v=202612161022">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -196,7 +196,7 @@
   <div class="hero-photo"><img src="assets/photos/sarah-hero.webp" alt="An adviser laughing with a client across the meeting table" fetchpriority="high"></div>
   <div class="arcset br"><div class="arc ring o-br g-brass-maple"></div><div class="arc ring o-br"></div><div class="arc o-br g-overcast-workshirt"></div></div>
   <div class="approve-wrap">
-    <div class="approve" data-approve-card>
+    <div class="approve" data-approve-card data-still>
       <div class="hd"><span>Waiting for your approval</span><em data-count>3 prepared</em></div>
       <div class="row"><div>File note<small>Shah family &middot; discovery meeting</small></div><button class="ok" data-ok>Approve</button></div>
       <div class="row"><div>SOA request pack<small>Spencer family &middot; retirement strategy</small></div><button class="ok" data-ok>Approve</button></div>
@@ -210,7 +210,14 @@
 
 <!-- ================= BOTTLENECK ================= -->
 <!-- ================= CREDENTIALS ================= -->
-<div class="trust"><div class="wrap"><span class="trust-k">In practice at</span><span class="trust-n">Falcon Financial Advisers</span><span class="trust-n">Regional Prosperity <em>PFS Practice of the Year (3+ Advisers) 2026</em></span></div></div>
+<div class="trust trust-pr" data-band><div class="wrap">
+  <div class="pr-hd"><span class="trust-k" id="pr-k">In practice at</span></div>
+  <div class="pr-view"><ul class="prs" aria-labelledby="pr-k">
+      <li class="pr"><span class="pr-ic pr-ic-rp"><img src="assets/logos/rp-icon-field-square.svg" alt="" draggable="false"></span><div><b>Regional Prosperity</b><span class="pr-d">PFS Practice of the Year <em>3+ Advisers &middot; 2026</em></span></div></li>
+      <li class="pr"><span class="pr-ic pr-ic-falcon"><img src="assets/logos/falcon-mark-white.svg" alt="" draggable="false"></span><div><b>Falcon Financial Advisers</b><span class="pr-d"><a href="#proof" draggable="false">Hear from Charlotte O&rsquo;Meara</a></span></div></li>
+      <li class="pr"><span class="pr-ic pr-ic-link"><img src="assets/logos/link-wealth-icon-white.svg" alt="" draggable="false"></span><div><b>Link Wealth</b><span class="pr-d">Advice, accounting and finance</span></div></li>
+  </ul></div>
+</div></div>
 
 <section class="bn" id="bottleneck" data-phase="1" aria-label="Where the 21 days go">
   <div class="bn-stick">
@@ -540,6 +547,59 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=202612070856"></script>
+<script src="assets/site.js?v=202612161026"></script>
+<script>
+/* In practice at: a slow moving band. It eases to a stop under the mouse or keyboard focus, can be dragged
+   or swiped. With reduced motion on, it stays still. */
+(function(){
+  var band=document.querySelector('[data-band]');if(!band)return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var view=band.querySelector('.pr-view'),list=band.querySelector('.prs');
+  var items=[].slice.call(list.children),setW=0,pos=0,v=0,SPEED=38,last=0;
+  var hover=false,focus=false,seen=true,drag=null,moved=false,hold=0;
+  band.classList.add('moving');
+  function build(){
+    [].slice.call(list.querySelectorAll('[data-copy]')).forEach(function(c){c.remove()});
+    setW=items.reduce(function(w,li){return w+li.getBoundingClientRect().width},0);
+    for(var n=Math.ceil(view.clientWidth/setW);n>0;n--)items.forEach(function(li){
+      var c=li.cloneNode(true);c.setAttribute('data-copy','');c.setAttribute('aria-hidden','true');c.classList.remove('on');
+      [].slice.call(c.querySelectorAll('a')).forEach(function(x){x.tabIndex=-1});list.appendChild(c)});
+    place();
+  }
+  function place(){pos=((pos%setW)+setW)%setW;list.style.transform='translate3d('+(-pos)+'px,0,0)'}
+  function tick(t){
+    var dt=Math.min((t-last)/1000,.05);last=t;
+    if(!drag&&seen){
+      var want=(hover||focus||t<hold)?0:SPEED;
+      v+=(want-v)*(1-Math.exp(-dt*4));
+      if(Math.abs(v)>.2){pos+=v*dt;place()}
+    }
+    requestAnimationFrame(tick);
+  }
+  view.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hover=true});
+  view.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')hover=false});
+  view.addEventListener('pointerdown',function(e){if(e.button)return;drag={x:e.clientX,p:pos,lx:e.clientX,lt:e.timeStamp};moved=false;v=0});
+  addEventListener('pointermove',function(e){
+    if(!drag)return;var dx=e.clientX-drag.x;
+    if(!moved&&Math.abs(dx)>6){moved=true;band.classList.add('dragging')}
+    if(moved){var dt=e.timeStamp-drag.lt;if(dt>0)v=Math.max(-1400,Math.min(1400,-(e.clientX-drag.lx)/dt*1000));drag.lx=e.clientX;drag.lt=e.timeStamp;pos=drag.p-dx;place()}
+  });
+  function drop(e){if(!drag)return;if(!moved)v=0;drag=null;band.classList.remove('dragging');if(e.pointerType!=='mouse')hold=performance.now()+2600}
+  addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+  view.addEventListener('click',function(e){
+    if(moved){e.preventDefault();moved=false;return}
+    var li=e.target.closest('.pr');[].slice.call(list.children).forEach(function(x){x.classList.toggle('on',x===li&&!x.classList.contains('on'))});
+  });
+  list.addEventListener('focusin',function(e){
+    if(!e.target.matches(':focus-visible'))return;
+    focus=true;view.scrollLeft=0;pos=e.target.closest('.pr').offsetLeft;place();
+  });
+  list.addEventListener('focusout',function(){focus=false});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(en){seen=en[0].isIntersecting}).observe(band);
+  addEventListener('resize',build);
+  build();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(build);
+  requestAnimationFrame(function(t){last=t;requestAnimationFrame(tick)});
+})();
+</script>
 </body>
 </html>

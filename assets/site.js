@@ -55,6 +55,7 @@
       cnt.textContent=btns.length+' prepared';foot.textContent=foot0;
     }
     card.addEventListener('click',function(e){var b=e.target.closest('[data-ok]');if(b)approve(b)});
+    if(card.hasAttribute('data-still'))return; /* home hero: waits for a click, doesn't play itself */
     var steps=[[0,reset,true]];
     btns.forEach(function(b,i){steps.push([1700+i*1500,function(){approve(b)}])});
     loop(card,steps,1700+btns.length*1500+2600);
